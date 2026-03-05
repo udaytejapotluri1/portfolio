@@ -143,7 +143,7 @@ export default function Hero() {
 
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[rgba(3,3,8,0.3)] to-[#030308] z-0" />
 
-      <div className="relative z-10 max-w-6xl mx-auto px-6 text-center">
+      <div className="relative z-10 max-w-6xl mx-auto px-6 pb-24 text-center">
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -233,7 +233,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 2 }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-slate-500 hover:text-purple-400 transition-colors"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 text-slate-500 hover:text-purple-400 transition-colors"
       >
         <span className="text-xs font-medium tracking-widest uppercase">Scroll</span>
         <motion.div
